@@ -11,7 +11,6 @@ analysis, awareness-score construction, and machine-learning
 classification.
 
 **Project:** Essentials of Data Science Practical -- Mini Project\
-**Subject Code:** 23CS/MC/P452\
 **Dataset:** Student survey responses collected through Google Forms\
 **Dataset size:** 101 records and 26 attributes
 
